@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Shop - Продажа старых групп</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* ===== ЗВЕЗДОПАД ФОН ===== */
+.star-bg {
+    position: fixed;
+    width: 2px;
+    height: 2px;
+    background: #d35aff;
+    opacity: 0.8;
+    animation: fall linear infinite;
+    pointer-events: none;
+}
+@keyframes fall {
+    0% { transform: translate(0,0); opacity:1; }
+    100% { transform: translate(800px,700px); opacity:0; }
+}
+
+/* ===== HEADER ===== */
+header {
+    margin: 30px auto;
+    max-width: 900px;
+    padding: 40px;
+    text-align: center;
+    background: linear-gradient(135deg, #4b0082, #8a2be2, #d35aff);
+    border-radius: 20px;
+    box-shadow: 0 0 35px rgba(211,90,255,0.6);
+}
+header h1 {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #d35aff, 0 0 25px #ff66ff;
+}
+
+/* ===== MAIN ===== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== CARD ===== */
+.year-section {
+    margin-bottom: 30px;
+    padding: 25px;
+    border-radius: 14px;
+    background-color: #1a1a1a;
+    border: 2px solid #d35aff;
+    text-align: center;
+    position: relative;
+    transition: .3s;
+}
+.year-section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px #d35aff, 0 0 45px #e673ff;
+}
+
+/* ===== METEORS INSIDE ===== */
+.effect-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+.meteor {
+    position: absolute;
+    width: 3px;
+    height: 10px;
+    background: linear-gradient(45deg,#d35aff,#ff66ff);
+    border-radius: 50%;
+    animation: meteor 1.2s linear infinite;
+}
+@keyframes meteor {
+    from { transform: translate(0,0); opacity:1; }
+    to { transform: translate(120px,-60px); opacity:0; }
+}
+
+/* ===== TEXT ===== */
+.year-section h2 {
+    color: #ff9bff;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.dollar {
+    color: #00ff66;
+    text-shadow: 0 0 8px #00ff66;
+}
+.star {
+    color: #ffd700;
+    font-size: 1.6rem;
+    text-shadow: 0 0 8px #ffd700;
+}
+
+.premium-text {
+    margin-top: 6px;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+/* ===== BUTTON ===== */
+.button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 12px 28px;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#8a2be2,#d35aff);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 12px rgba(211,90,255,.6);
+    transition: .3s;
+}
+.button:hover {
+    box-shadow: 0 0 30px rgba(211,90,255,1);
+    transform: scale(1.05);
+}
+
+/* ===== BANNERS ===== */
+.banner-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.banner {
+    flex: 1 1 40%;
+    padding: 16px 22px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#fff,#8a2be2);
+    text-align: center;
+}
+.banner a {
+    color: #00ff66;
+    font-weight: bold;
+    text-decoration: none;
+}
+.banner span {
+    color: #000;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Urban Shop</h1>
+</header>
+
+<main>
+
+<div class="year-section">
+    <div class="effect-container"></div>
+    <h2>2022 год</h2>
+    <div class="price">
+        <span class="dollar">$3</span> /
+        <span class="star">150⭐</span>
+    </div>
+    <div class="premium-text">10 шт - Telegram Premium 1 year</div>
+    <a class="button" href="https://t.me/denchik3512" target="_blank">Продать чат</a>
+</div>
+
+<div class="year-section">
+    <div class="effect-container"></div>
+    <h2>2023 год</h2>
+    <div class="price">
+        <span class="dollar">$1</span> /
+        <span class="star">50⭐</span>
+    </div>
+    <a class="button" href="https://t.me/denchik3512" target="_blank">Продать чат</a>
+</div>
+
+<div class="year-section">
+    <div class="effect-container"></div>
+    <h2>2024 год</h2>
+    <div class="price">Договорная</div>
+    <a class="button" href="https://t.me/denchik3512" target="_blank">Продать чат</a>
+</div>
+
+<div class="banner-container">
+    <div class="banner">
+        <span>Продай свой чат прямо сейчас - </span>
+        <a href="https://t.me/denchik3512" target="_blank">@denchik3512</a>
+    </div>
+    <div class="banner">
+        <span>Отзывы наших клиентов: </span>
+        <a href="https://t.me/+hEba_8cz5N5lNzMy" target="_blank">клик</a>
+    </div>
+</div>
+
+</main>
+
+<script>
+for(let i=0;i<80;i++){
+    const s=document.createElement('div');
+    s.className='star-bg';
+    s.style.left=Math.random()*100+'vw';
+    s.style.top=Math.random()*100+'vh';
+    s.style.animationDuration=(2+Math.random()*6)+'s';
+    document.body.appendChild(s);
+}
+
+document.querySelectorAll('.effect-container').forEach(c=>{
+    for(let i=0;i<8;i++){
+        const m=document.createElement('div');
+        m.className='meteor';
+        m.style.left=Math.random()*+'%';
+        m.style.top=Math.random()*'%';
+        c.appendChild(m);
+    }
+});
+</script>
+
+</body>
+</html>
